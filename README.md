@@ -56,8 +56,8 @@ pandas>=2.0,<3
 First, clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd freight-rate-prediction
+git clone https://github.com/Rishaan08/Freight_Rate_Prediction.git
+cd Freight_Rate_Prediction
 ```
 
 Create and activate a virtual environment.
