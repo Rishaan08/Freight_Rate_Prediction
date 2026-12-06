@@ -109,7 +109,7 @@ jupyter notebook
 Open:
 
 ```text
-freight_rate_model_selection_and_final_run.ipynb
+freight_rate.ipynb
 ```
 
 Run all cells sequentially, starting from the first cell.
